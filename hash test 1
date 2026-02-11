@@ -1,0 +1,240 @@
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ sort name | uniq -d
+{0832DF638EC31B2D6B2A1C90A13204AA37641B70C520E4248C1D6397992720A3401C7C7FD3A46F6A7D84AE98F0EFA230B9DAA790B1F78AE9826283D54F67552B7B4D08471D8517C95B47D7BCD94BB7BEFD711E19B44CAFF490581D5A40501FA770CD3B0D91DDE0276625768C5F23EA31857F66F09D3BF95145FDDEEA3C28949FF854FC91E0EE45ACCC564CC6F07AD13D%}
+{18E20055A7F38FEA032D35864AE527FFE84909F15221A13B41F85F13DEFC73FEF0E6FEE6F2C7430FDF1468AA41B7B03E2F008A4F4A324DFC40C6962CCAEDF9C27745FCA45273B69C04651345C07C0C391E0292BF8B797DDCC27BCB1E552C04949CF92698D683FBF7374AB921515FA7FEFAD4113FA6C58C15809BECB599AEDFDF47A1779731B832529B1601593DD45616%}
+{23FBFEA9E5D863F568F54352935464969C71F8B498D5542771A504CD8B4037178C2AA0876EEE8C94A334AA277B6BDC7E9FF503C69BE7D606DDC6296D15AC41ABEC83C86ABF10143CE1D58322860F21B1428AB0F761ADB7E0BFEBC3E61CA2E3EEEA3471A9316C1CB480D305C2BBA5DFF20B25A5C1848941E22FFB7B9DDBA28EF09176FB5BF05E804ED3F907CB1B8CBC12%}
+{58CB840F6BC2DBBA65A0970A03E33A90ADAA288B96BEA122508D9F4CB968407EA14F94BB3623047926416BBC3BAF684802C46ACD634D7E8AE145820A55E63D039546C4447C2C86D98B21B4FEB8FA23EBD84EF5629CCD30B7373ADAA33EE43CA1FB25732BA80BACBA4C5BC42D50ED8E0F5F9731708857BFA4D4140DAFBCA4A893EBF6D58E19688B2F2E3CC6C9690E3984%}
+{5A0C99A087F1CB289F0E8AC5060E0FB5E9924114D1FCBAB45423095181500CFA3295884364A6173CC5C0AD8EF2511AF33C354D6F0964EF59983D89CFB3C17E31A61B127C48D07140BA6ADD4968341B0E8EC6A1B513BB7EA083B6848F307131D92F40B80338DCEE778733767892ECCB0247D2CF081171C56167EB2989DC6E61A9E0011F6A77F330B82E46EC7C992A8B18%}
+{5E4DFA608ED580F481BA6F7C0FE97B56B93667BFE6378F7D3844D6F1E7C57E8CEDB02C9436839322C24DB51761B811A641C275F0FC01F6D2601F84B26372EC2697F6DFE2E8E80E5994396E22D6ADA37893EEDF39ECE3AA7C2C93CA579A828EC6A033103BDB3ADA68556CD174F730AF5FB133911DC6720949D539797AAC186932726565A3EB74E930045B4D7FAEFE331C%}
+{6C6E45E88637E2B65751459A0209B69998ED5B9D641874C27BDB02DF097277C2D3E135D8439FBCD6C14A3E2E9799FF29E120F3BEDE2E327FD58644DE872B0259654307BCB3A95BA5F0219684A23C14F4D946999007A95D948EEB89FC7523618B9EED8BE5C7895C524945053EBE7CE2BAE03037F3609245C97F76BF89968BE48AB5071C97AFFC94CF20C813219E27BA5E%}
+{792E55A096F1940C2BA07D8750C70F46C166029080CD9EC3531EE034F6B720BE5D5447AB4F1F57A4A195C462ABA0F9DDBC79752DC4BC7D40C8D5FC73C2108847EA2B81A1EF040FB7D7B97E71B29F01D468F259B2A43CF294B49C247F47BE72B02E12EB730CF8B23812997A74EAF7188F8F73589A67D3E7CA101A7D3D5F6DD0B2F3682EC2289600A907F76FD457BA530E%}
+{820BB0C349D8131195FB0E96615A41D6C4AFD056641B15050ACE01DBBAF81AAF3D5B8E925C49B1B74C27897322C48CAF11ACE222D6D0B496F9B74CDA28412A5AF14488297EB11770FFB5D581210928BD331FEAB543EA0CEC6E1464A535A70DB4814843228F3F2CF63FF581135BE39AE7A15495041CD2362AB80B5058F3423EB559383EB1B6B2153D6C4D4C1636955FAC%}
+{83255EF6CAE15E993D9CFD07D389F2E0B7AA2DF72892A989832D9846D2647DF3B192FA8B470297E4292517C4821696DDD9D374268BA9D34167CAE516B56BA6C501FA075FF6EAE6A99B4E04FE2F13B05969CA64AEF49A1626E62C55C8EA3F8DCC7ABCA124570013CBEC98CF81F82265873C9D1DF68AB08265509F505FDA7DACF47B272174B07D1E66D623823D157FAA72%}
+{B5D49C74A9FCE857AB3BDD7D6ACF21D7CC1EFFC373D25A084DCDF9C33108522AF6610DB0F356A01276D05CC88BF46C0092EB91ABA5DFF368D4115F3E96CBC98B8452250C8A6089D5F5962FB9986209BB428CBB4454EFFC83CD30E48FD3AD6DBE077FF9E3666CD2A338C244B643DA6460EEB80FE0EF6BEDE7292CF87756355414BAE1ABCBAE10F5CAB656D61E9D8577E1%}
+{E57A8B84AEB57DE2669106B611F8586FF2610932417FF17B73F8A0B45349E9855A57A3E3B720FD757A230A346F0245D681A8E72F8347940F3DF59EA90751957D8B425D49E9795EFADB00689B872669CFDE5F30638A3B9AED14E50E0EB4408DFF8CFFF471BB2B6C64DC375B33231CDE57EC9E198F3F1655564AF3AD3D578AD204F34273FA88E97CFF8EEF5EB231AB3F69%}
+{FBACE65807D4BB6E3FD2313A143AFBFAACAE72751916113A2481B4920DA079C24BC66481AB5032B4B83C7FC444891425980B601EE4C27E9B69E5DA4F9FEDB64CDD55F0039E4D3DDA9580945E7FB2ADDE92D15749F1F0E06695CBF48C0A3AFDAB56ED8B2F8D9F74842590B9CE2DC211EC78CF626AF99913DBEB264B7F10743CA8E092E06294E99E9A0137567C0B38ACC6%}
+{FF56259600E5A5C6D948EA4204C6C4B3C11ADB5E718F6240D9D4C11223F44189587FD55B5BF3D173BE0B8D77FA9CF8A5BB972C0EFA0842EBF3D05836792C5E1A470BC2E306C47AE7CE636A9925D56F99CF723113DEB598B7C260C4A441D94CF9178433709E3FD88CAC1661FC4BACAC8BCA1052BF5AEA4DE17F4137A4DF4CAB80A6745F6C924BFA4D2A77D3A0F739D3B8%}
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ xxd -r -p name > name.bin
+
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ sudo apt install ent
+[sudo] password for kali: 
+Installing:                     
+  ent
+                                                                                                                                                                       
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 1609
+  Download size: 14.0 kB
+  Space needed: 37.9 kB / 60.1 GB available
+
+Get:1 http://mirrors.esto.network/kali kali-rolling/main amd64 ent amd64 1.2debian-3 [14.0 kB]
+Fetched 14.0 kB in 1s (20.4 kB/s)
+Selecting previously unselected package ent.
+(Reading database ... 422303 files and directories currently installed.)
+Preparing to unpack .../ent_1.2debian-3_amd64.deb ...
+Unpacking ent (1.2debian-3) ...
+Setting up ent (1.2debian-3) ...
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for kali-menu (2025.4.3) ...
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ ent name.bin
+Entropy = 7.906946 bits per byte.
+
+Optimum compression would reduce the size
+of this 5760 byte file by 1 percent.
+
+Chi square distribution for 5760 samples is 720.53, and randomly
+would exceed this value less than 0.01 percent of the times.
+
+Arithmetic mean value of data bytes is 129.3859 (127.5 = random).
+Monte Carlo value for Pi is 3.183333333 (error 1.33 percent).
+Serial correlation coefficient is -0.019701 (totally uncorrelated = 0.0).
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ sudo apt install hashes.bin 
+Error: Unable to locate package hashes.bin
+Error: Couldn't find any package by glob 'hashes.bin'
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ sudo apt install dieharder                     
+Installing:                     
+  dieharder
+                                                                                                                                                                       
+Installing dependencies:
+  libdieharder3t64  libgsl28  libgslcblas0
+                                                                                                                                                                       
+Suggested packages:
+  gsl-ref-psdoc  | gsl-doc-pdf  | gsl-doc-info  | gsl-ref-html
+
+Summary:
+  Upgrading: 0, Installing: 4, Removing: 0, Not Upgrading: 1609
+  Download size: 1,600 kB
+  Space needed: 5,293 kB / 60.1 GB available
+
+Continue? [Y/n] y
+Get:1 http://http.kali.org/kali kali-rolling/main amd64 libgslcblas0 amd64 2.8+dfsg-5.1 [137 kB]
+Get:2 http://http.kali.org/kali kali-rolling/main amd64 libgsl28 amd64 2.8+dfsg-5.1 [1,068 kB]
+Get:4 http://http.kali.org/kali kali-rolling/main amd64 dieharder amd64 3.31.1.4-1.1+b1 [221 kB]
+Get:3 http://http.kali.org/kali kali-rolling/main amd64 libdieharder3t64 amd64 3.31.1.4-1.1+b1 [174 kB]
+Fetched 1,600 kB in 5s (340 kB/s)         
+Selecting previously unselected package libgslcblas0:amd64.
+(Reading database ... 422309 files and directories currently installed.)
+Preparing to unpack .../libgslcblas0_2.8+dfsg-5.1_amd64.deb ...
+Unpacking libgslcblas0:amd64 (2.8+dfsg-5.1) ...
+Selecting previously unselected package libgsl28:amd64.
+Preparing to unpack .../libgsl28_2.8+dfsg-5.1_amd64.deb ...
+Unpacking libgsl28:amd64 (2.8+dfsg-5.1) ...
+Selecting previously unselected package libdieharder3t64.
+Preparing to unpack .../libdieharder3t64_3.31.1.4-1.1+b1_amd64.deb ...
+Unpacking libdieharder3t64 (3.31.1.4-1.1+b1) ...
+Selecting previously unselected package dieharder.
+Preparing to unpack .../dieharder_3.31.1.4-1.1+b1_amd64.deb ...
+Unpacking dieharder (3.31.1.4-1.1+b1) ...
+Setting up libgslcblas0:amd64 (2.8+dfsg-5.1) ...
+Setting up libgsl28:amd64 (2.8+dfsg-5.1) ...
+Setting up libdieharder3t64 (3.31.1.4-1.1+b1) ...
+Setting up dieharder (3.31.1.4-1.1+b1) ...
+Processing triggers for libc-bin (2.41-12) ...
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for kali-menu (2025.4.3) ...
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ dieharder -g 201 -f name.bin  
+Error:  dtest_num = -1.  No test found.
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ dieharder -g 40 -f name.bin
+Error:  dtest_num = -1.  No test found.
+                                                                                                                                                                       
+┌──(kali㉿kali)-[~/Desktop/hash]
+└─$ dieharder -a -f name.bin
+#=============================================================================#
+#            dieharder version 3.31.1 Copyright 2003 Robert G. Brown          #
+#=============================================================================#
+   rng_name    |           filename             |rands/second|
+        mt19937|                        name.bin|  3.04e+08  |
+#=============================================================================#
+        test_name   |ntup| tsamples |psamples|  p-value |Assessment
+#=============================================================================#
+   diehard_birthdays|   0|       100|     100|0.74204313|  PASSED  
+      diehard_operm5|   0|   1000000|     100|0.27715567|  PASSED  
+  diehard_rank_32x32|   0|     40000|     100|0.44549187|  PASSED  
+    diehard_rank_6x8|   0|    100000|     100|0.86274282|  PASSED  
+   diehard_bitstream|   0|   2097152|     100|0.66336312|  PASSED  
+        diehard_opso|   0|   2097152|     100|0.90431329|  PASSED  
+        diehard_oqso|   0|   2097152|     100|0.85582387|  PASSED  
+         diehard_dna|   0|   2097152|     100|0.75670967|  PASSED  
+diehard_count_1s_str|   0|    256000|     100|0.36963963|  PASSED  
+diehard_count_1s_byt|   0|    256000|     100|0.65734800|  PASSED  
+ diehard_parking_lot|   0|     12000|     100|0.59288414|  PASSED  
+    diehard_2dsphere|   2|      8000|     100|0.66134171|  PASSED  
+    diehard_3dsphere|   3|      4000|     100|0.85238352|  PASSED  
+     diehard_squeeze|   0|    100000|     100|0.28868859|  PASSED  
+        diehard_sums|   0|       100|     100|0.21290032|  PASSED  
+        diehard_runs|   0|    100000|     100|0.46253505|  PASSED  
+        diehard_runs|   0|    100000|     100|0.35608456|  PASSED  
+       diehard_craps|   0|    200000|     100|0.16483476|  PASSED  
+       diehard_craps|   0|    200000|     100|0.10856463|  PASSED  
+ marsaglia_tsang_gcd|   0|  10000000|     100|0.09644224|  PASSED  
+ marsaglia_tsang_gcd|   0|  10000000|     100|0.83461722|  PASSED  
+         sts_monobit|   1|    100000|     100|0.43000839|  PASSED  
+            sts_runs|   2|    100000|     100|0.84629136|  PASSED  
+          sts_serial|   1|    100000|     100|0.88235238|  PASSED  
+          sts_serial|   2|    100000|     100|0.67775996|  PASSED  
+          sts_serial|   3|    100000|     100|0.77271041|  PASSED  
+          sts_serial|   3|    100000|     100|0.23041853|  PASSED  
+          sts_serial|   4|    100000|     100|0.48569549|  PASSED  
+          sts_serial|   4|    100000|     100|0.59984190|  PASSED  
+          sts_serial|   5|    100000|     100|0.95160437|  PASSED  
+          sts_serial|   5|    100000|     100|0.76803651|  PASSED  
+          sts_serial|   6|    100000|     100|0.61152810|  PASSED  
+          sts_serial|   6|    100000|     100|0.97771552|  PASSED  
+          sts_serial|   7|    100000|     100|0.21732950|  PASSED  
+          sts_serial|   7|    100000|     100|0.14943235|  PASSED  
+          sts_serial|   8|    100000|     100|0.36058793|  PASSED  
+          sts_serial|   8|    100000|     100|0.35479104|  PASSED  
+          sts_serial|   9|    100000|     100|0.51614252|  PASSED  
+          sts_serial|   9|    100000|     100|0.62199503|  PASSED  
+          sts_serial|  10|    100000|     100|0.29889852|  PASSED  
+          sts_serial|  10|    100000|     100|0.63516548|  PASSED  
+          sts_serial|  11|    100000|     100|0.44026499|  PASSED  
+          sts_serial|  11|    100000|     100|0.99088758|  PASSED  
+          sts_serial|  12|    100000|     100|0.20931737|  PASSED  
+          sts_serial|  12|    100000|     100|0.77058377|  PASSED  
+          sts_serial|  13|    100000|     100|0.36958914|  PASSED  
+          sts_serial|  13|    100000|     100|0.11485518|  PASSED  
+          sts_serial|  14|    100000|     100|0.11441777|  PASSED  
+          sts_serial|  14|    100000|     100|0.10163187|  PASSED  
+          sts_serial|  15|    100000|     100|0.13089861|  PASSED  
+          sts_serial|  15|    100000|     100|0.70580038|  PASSED  
+          sts_serial|  16|    100000|     100|0.58654810|  PASSED  
+          sts_serial|  16|    100000|     100|0.63315404|  PASSED  
+         rgb_bitdist|   1|    100000|     100|0.91997709|  PASSED  
+         rgb_bitdist|   2|    100000|     100|0.08095492|  PASSED  
+         rgb_bitdist|   3|    100000|     100|0.68631661|  PASSED  
+         rgb_bitdist|   4|    100000|     100|0.15195749|  PASSED  
+         rgb_bitdist|   5|    100000|     100|0.81659950|  PASSED  
+         rgb_bitdist|   6|    100000|     100|0.55964393|  PASSED  
+         rgb_bitdist|   7|    100000|     100|0.68520098|  PASSED  
+         rgb_bitdist|   8|    100000|     100|0.92436077|  PASSED  
+         rgb_bitdist|   9|    100000|     100|0.49188926|  PASSED  
+         rgb_bitdist|  10|    100000|     100|0.19444758|  PASSED  
+         rgb_bitdist|  11|    100000|     100|0.11102463|  PASSED  
+         rgb_bitdist|  12|    100000|     100|0.88171885|  PASSED  
+rgb_minimum_distance|   2|     10000|    1000|0.09054174|  PASSED  
+rgb_minimum_distance|   3|     10000|    1000|0.15877944|  PASSED  
+rgb_minimum_distance|   4|     10000|    1000|0.08840747|  PASSED  
+rgb_minimum_distance|   5|     10000|    1000|0.60464241|  PASSED  
+    rgb_permutations|   2|    100000|     100|0.86372902|  PASSED  
+    rgb_permutations|   3|    100000|     100|0.21531660|  PASSED  
+    rgb_permutations|   4|    100000|     100|0.47547038|  PASSED  
+    rgb_permutations|   5|    100000|     100|0.64738888|  PASSED  
+      rgb_lagged_sum|   0|   1000000|     100|0.93901360|  PASSED  
+      rgb_lagged_sum|   1|   1000000|     100|0.82143178|  PASSED  
+      rgb_lagged_sum|   2|   1000000|     100|0.87828155|  PASSED  
+      rgb_lagged_sum|   3|   1000000|     100|0.62383923|  PASSED  
+      rgb_lagged_sum|   4|   1000000|     100|0.63912956|  PASSED  
+      rgb_lagged_sum|   5|   1000000|     100|0.54482363|  PASSED  
+      rgb_lagged_sum|   6|   1000000|     100|0.94358058|  PASSED  
+      rgb_lagged_sum|   7|   1000000|     100|0.96749378|  PASSED  
+      rgb_lagged_sum|   8|   1000000|     100|0.95400867|  PASSED  
+      rgb_lagged_sum|   9|   1000000|     100|0.72639396|  PASSED  
+      rgb_lagged_sum|  10|   1000000|     100|0.81298749|  PASSED  
+      rgb_lagged_sum|  11|   1000000|     100|0.27065193|  PASSED  
+      rgb_lagged_sum|  12|   1000000|     100|0.99442833|  PASSED  
+      rgb_lagged_sum|  13|   1000000|     100|0.83985973|  PASSED  
+      rgb_lagged_sum|  14|   1000000|     100|0.52748373|  PASSED  
+      rgb_lagged_sum|  15|   1000000|     100|0.20774124|  PASSED  
+      rgb_lagged_sum|  16|   1000000|     100|0.99455733|  PASSED  
+      rgb_lagged_sum|  17|   1000000|     100|0.71595028|  PASSED  
+      rgb_lagged_sum|  18|   1000000|     100|0.94615807|  PASSED  
+      rgb_lagged_sum|  19|   1000000|     100|0.93668685|  PASSED  
+      rgb_lagged_sum|  20|   1000000|     100|0.84810505|  PASSED  
+      rgb_lagged_sum|  21|   1000000|     100|0.93138057|  PASSED  
+      rgb_lagged_sum|  22|   1000000|     100|0.75060398|  PASSED  
+      rgb_lagged_sum|  23|   1000000|     100|0.88883459|  PASSED  
+      rgb_lagged_sum|  24|   1000000|     100|0.82140929|  PASSED  
+      rgb_lagged_sum|  25|   1000000|     100|0.20441560|  PASSED  
+      rgb_lagged_sum|  26|   1000000|     100|0.43165114|  PASSED  
+      rgb_lagged_sum|  27|   1000000|     100|0.97215996|  PASSED  
+      rgb_lagged_sum|  28|   1000000|     100|0.56529161|  PASSED  
+      rgb_lagged_sum|  29|   1000000|     100|0.60545980|  PASSED  
+      rgb_lagged_sum|  30|   1000000|     100|0.43560546|  PASSED  
+      rgb_lagged_sum|  31|   1000000|     100|0.35437288|  PASSED  
+      rgb_lagged_sum|  32|   1000000|     100|0.82144087|  PASSED  
+     rgb_kstest_test|   0|     10000|    1000|0.87195457|  PASSED  
+     dab_bytedistrib|   0|  51200000|       1|0.91318746|  PASSED  
+             dab_dct| 256|     50000|       1|0.45849244|  PASSED  
+Preparing to run test 207.  ntuple = 0
+        dab_filltree|  32|  15000000|       1|0.57762912|  PASSED  
+        dab_filltree|  32|  15000000|       1|0.33144281|  PASSED  
+Preparing to run test 208.  ntuple = 0
+       dab_filltree2|   0|   5000000|       1|0.14883811|  PASSED  
+       dab_filltree2|   1|   5000000|       1|0.73444466|  PASSED  
+Preparing to run test 209.  ntuple = 0
+        dab_monobit2|  12|  65000000|       1|0.11572680|  PASSED  
